@@ -16,6 +16,7 @@
 
 
 6. Push con el programa "json_serializer", el cual serialice las lecturas de los sensores en formato json y los imprima en el monitor serie.
+
 ![image](https://user-images.githubusercontent.com/76855650/226075515-81786bca-d7a3-4a7d-a20e-96c4d2e00d76.png)
 
 
@@ -43,4 +44,5 @@ https://user-images.githubusercontent.com/76855650/226075547-eb40af16-3045-4e03-
 7. ¿Por qué creamos Credentials.h?
 
 8. Push con los programas "Bluetooth_logger" y "Conexion_WiFi". Advertencia: Si hay claves hardcodeadas, hay tabla.
+![image](https://user-images.githubusercontent.com/76855650/226076191-26649b16-6603-4843-bf67-64d40fc793c5.png)
 
