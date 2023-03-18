@@ -16,11 +16,15 @@
 
 
 6. Push con el programa "json_serializer", el cual serialice las lecturas de los sensores en formato json y los imprima en el monitor serie.
+![image](https://user-images.githubusercontent.com/76855650/226075515-81786bca-d7a3-4a7d-a20e-96c4d2e00d76.png)
 
 
 # Modulo RF
 
 1. Video en donde se vea que el celular envíe y reciba caracteres desde y hacia el ESP, usando el programa de ejemplo de Bluetooth que usamos en clase. Se tiene que ver simultáneamente el uso de la app "Terminal Bluetooth" y el monitor serial de Arduino.
+
+https://user-images.githubusercontent.com/76855650/226075547-eb40af16-3045-4e03-9f6b-588829042cb4.mp4
+
 
 2. Captura de pantalla de la recepción de lecturas de los sensores en la Terminal Bluetooth del celular.
 ![image](https://user-images.githubusercontent.com/76855650/226068148-f2daf6ea-b9c9-4562-9421-7736197f176c.png)
@@ -34,4 +38,9 @@
 5. Captura del archivo "Credentials.h"
 ![image](https://user-images.githubusercontent.com/76855650/226073976-81d82be7-0287-4ef2-9df0-8e9c5394f09e.png)
 
+6. ¿Podemos usar simultáneamente WiFi y Bluetooth con ESP32?
+
+7. ¿Por qué creamos Credentials.h?
+
+8. Push con los programas "Bluetooth_logger" y "Conexion_WiFi". Advertencia: Si hay claves hardcodeadas, hay tabla.
 
