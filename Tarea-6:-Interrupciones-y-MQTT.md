@@ -15,4 +15,5 @@ un capacitor actua como un filtro pasa altas o pasa bajas
  
 4.¿Cuál es la duración máxima default de una función que se invoca por interrupción en ESP32? ¿Se puede usar un Serial.println() dentro de un ISR?
 
-5. Push del programa "IntButton""
+5. Push del programa "IntButton"
+![image](https://user-images.githubusercontent.com/76855650/226139519-2d42f2f7-5ba9-4333-a586-939e6e8f6c4c.png)
