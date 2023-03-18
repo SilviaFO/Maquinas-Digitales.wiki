@@ -12,6 +12,8 @@
 4. ¿Por qué no podemos instalar Sketch Data Upload en Arduino IDE V2?
 
 5. Captura de las lecturas de los sensores imprimiéndose en el monitor serie con formato json, usando el programa "json_serializer"
+![image](https://user-images.githubusercontent.com/76855650/226074858-f3136192-76dc-46c7-9190-c132bca2b738.png)
+
 
 6. Push con el programa "json_serializer", el cual serialice las lecturas de los sensores en formato json y los imprima en el monitor serie.
 
