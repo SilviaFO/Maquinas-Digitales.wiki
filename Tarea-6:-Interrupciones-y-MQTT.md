@@ -12,7 +12,7 @@ El bouncing es cuand un boton, al ser mecanico, tiene fluctuaciones y no sube de
 Por un lado, una de sus tecnicas de mitigacion es por software y hace referencia a que, en el mismo programa, cambias algo para que no tome en cuenta estas oscilaciones. Por ejemplo, puede ser desde un delay(), hasta medir la cantidad de tiempo que ha pasado desde una medicion a otra y saltarnos ese intervalo con millis().
 Por el otro lado tenemos la mitigacion por hardware, que se refiere a que conectamos dispositivos externos que ayuden a estabilizarso. Por ejemplo, podemos tener un capacitor que actue como un filtro pasa altas o pasa bajas
  
-4.¿Cuál es la duración máxima default de una función que se invoca por interrupción en ESP32? ¿Se puede usar un Serial.println() dentro de un ISR?
+4. ¿Cuál es la duración máxima default de una función que se invoca por interrupción en ESP32? ¿Se puede usar un Serial.println() dentro de un ISR?
 
 5. Push del programa "IntButton"
 ![image](https://user-images.githubusercontent.com/76855650/226139519-2d42f2f7-5ba9-4333-a586-939e6e8f6c4c.png)
@@ -42,3 +42,4 @@ Por el otro lado tenemos la mitigacion por hardware, que se refiere a que conect
 https://user-images.githubusercontent.com/76855650/226152805-89385124-7648-4908-b6f2-b33b0fcd0672.MOV
 
 6. Push con el programa "aws_mqtt".
+![image](https://user-images.githubusercontent.com/76855650/226155660-a4065b6b-8eac-4920-ba20-4150d73c7068.png)
