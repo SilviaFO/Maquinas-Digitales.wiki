@@ -8,10 +8,9 @@ https://user-images.githubusercontent.com/76855650/226138906-eb313fad-59da-4884-
 Las interrupciones dejan de hacer lo que estaban haciendo hasta acabar y luego siguen, mientras que el polling nos da una ventaja en que no importa que se este haciendo, sigue el programa una y otra vez. Para leer un boton es mas adecuado pues tarda menos tiempo en realizar la accion
 
 3. Explicar qué es el rebote del botón (bouncig) y explicar sus técnicas de mitigación: Por software y por hardware.
-Un botno al ser mecanico tiene fluctuaciones y no sube de manera uniforme, sino que oscila hasta establecerse
-delay
-medir la cantidad de tiempo que ha pasado desde una medicion a otra y saltarnos ese tiemp
-un capacitor actua como un filtro pasa altas o pasa bajas
+El bouncing es cuand un boton, al ser mecanico, tiene fluctuaciones y no sube de manera uniforme, sino que oscila hasta establecerse.
+Por un lado, una de sus tecnicas de mitigacion es por software y hace referencia a que, en el mismo programa, cambias algo para que no tome en cuenta estas oscilaciones. Por ejemplo, puede ser desde un delay(), hasta medir la cantidad de tiempo que ha pasado desde una medicion a otra y saltarnos ese intervalo con millis().
+Por el otro lado tenemos la mitigacion por hardware, que se refiere a que conectamos dispositivos externos que ayuden a estabilizarso. Por ejemplo, podemos tener un capacitor que actue como un filtro pasa altas o pasa bajas
  
 4.¿Cuál es la duración máxima default de una función que se invoca por interrupción en ESP32? ¿Se puede usar un Serial.println() dentro de un ISR?
 
@@ -34,8 +33,12 @@ un capacitor actua como un filtro pasa altas o pasa bajas
 ![image](https://user-images.githubusercontent.com/76855650/226149990-15e233cd-f32d-4ab3-9e1d-3ca2a56072a7.png)
 
 3. Captura de la terminal serie donde se muestre que el ESP envía lecturas al servidor MQTT.
+![image](https://user-images.githubusercontent.com/76855650/226152094-592e7e7d-d606-4955-8675-cf6ee7c8f8d0.png)
 
 4. Captura del cliente de prueba de IoT Core leyendo los mensajes que llegan al servidor MQTT.
+![image](https://user-images.githubusercontent.com/76855650/226152362-fb9d82bb-5b3e-40cb-9edb-14811695e584.png)
 
 5. Video que muestre que se envía un mensaje desde el cliente de prueba hacia el tópico al que está suscrito el ESP. En la terminal serial debe verse que el ESP recibe el mensaje y lo despliega.
-Push con el programa "aws_mqtt".
+https://user-images.githubusercontent.com/76855650/226152805-89385124-7648-4908-b6f2-b33b0fcd0672.MOV
+
+6. Push con el programa "aws_mqtt".
