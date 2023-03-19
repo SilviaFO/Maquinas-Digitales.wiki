@@ -20,13 +20,13 @@ Por el otro lado tenemos la mitigacion por hardware, que se refiere a que conect
 
 # MQTT
 1. Captura con las pruebas de alcance del endpoint del servidor MQTT (Broker MQTT) de Amazon y explica cuál es el propósito de cada una.Las pruebas se hacen desde la terminal del sistema operativo: 
-1) ping: nos sirve para que el servidor nos de una direccion IP
+- ping: nos sirve para que el servidor nos de una direccion IP
 ![image](https://user-images.githubusercontent.com/76855650/226144503-853dd28a-5b83-402f-891d-826d36ca3c72.png)
 
-2) tracert(Windows): nos dice cuales son los servidores  y routers que hay entre mi consola y ese servidor
+- tracert(Windows): nos dice cuales son los servidores  y routers que hay entre mi consola y ese servidor
 ![image](https://user-images.githubusercontent.com/76855650/226149074-c9db6e28-e25a-4496-a30d-d3d0a0314f72.png)
 
-3) telnet: te permite conocer el puerto del servidor
+- telnet: te permite conocer el puerto del servidor
 ![image](https://user-images.githubusercontent.com/76855650/226149300-827306a7-ef65-413f-b7e9-e6756eb4936f.png)
 
 2. Captura del objeto Axolote_{tu_nombre} en la consola de administración de IoT Core.
