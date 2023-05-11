@@ -33,7 +33,7 @@ Push con el programa "led_pwm"
 # Timestream
 
 1. Captura de la tabla "Axolote_{tu_nombre}" en Timestream.
-
+<img width="915" alt="image" src="https://github.com/SilviaFO/Maquinas-Digitales/assets/76855650/7d3b5097-b451-4ef2-8931-102fe690c6cf">
 
 2. Captura de la regla de redireccionamiento  de mensajes MQTT "Axolote{tu_nombre}" en la consola de administración de AWS.
 
