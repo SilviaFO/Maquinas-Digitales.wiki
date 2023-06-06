@@ -15,5 +15,7 @@
 
 * Video en donde se utilice un cable de control para alternar entre los leds de colores conectados al relevador.
 
-Los video son de la ESP32 de un companero porque la mia se rompio y le pedi si podia usar la de el
-![](https://t.me/c/1617424502/367)
+Los videos no los pude realizar porque en la noche ocurrio una tragedia pero entrego lo que tengo
+
+https://github.com/SilviaFO/Maquinas-Digitales/assets/76855650/dde077cc-2e8d-4f77-9cca-7222aa470996
+
