@@ -14,3 +14,6 @@
 ![image](https://github.com/SilviaFO/Maquinas-Digitales/assets/76855650/e08415bf-07c7-4cce-bf90-626433379de1)
 
 * Video en donde se utilice un cable de control para alternar entre los leds de colores conectados al relevador.
+
+Los video son de la ESP32 de un companero porque la mia se rompio y le pedi si podia usar la de el
+![](https://t.me/c/1617424502/367)
